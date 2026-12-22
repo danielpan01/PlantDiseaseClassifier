@@ -1,10 +1,10 @@
 # Plant Disease Classifier daily maintenance report
 
-Checked on **2026-12-21** (America/New_York).
+Checked on **2026-12-22** (America/New_York).
 
 Generated automatically by the daily project health workflow. This is a maintenance observation, not a new research result or full-dataset training run.
 
-**Summary:** 0 failed checks; 0 unverified external checks.
+**Summary:** 3 failed checks; 0 unverified external checks.
 
 | Check | Status | Observation |
 | --- | --- | --- |
@@ -30,7 +30,9 @@ Generated automatically by the daily project health workflow. This is a maintena
 | SVG: docs/assets/research-banner.svg | PASS | SVG root and XML structure checked |
 | https://doi.org/10.58445/rars.1772 | PASS | HTTP 200; reachability only |
 | https://www.kaggle.com/datasets/emmarex/plantdisease | PASS | HTTP 200; reachability only |
-| Dependency vulnerability audit | PASS | 74 installed packages audited; no known vulnerabilities reported by PyPI (official PyTorch CPU builds matched to upstream versions) |
+| Dependency vulnerability audit | FAIL | 2 findings or unverified packages; see details below |
+| Audit: pillow==13.0.0 | FAIL | CVE-2026-137940; fixed versions: No published fix |
+| Audit: transformers==5.22.2 | FAIL | CVE-2026-145808; fixed versions: 5.25.0 |
 
 ## Dependency release watch
 
